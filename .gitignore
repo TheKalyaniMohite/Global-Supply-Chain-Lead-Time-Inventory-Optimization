@@ -1,0 +1,18 @@
+# Dataset (Too large for GitHub - users should download from Kaggle)
+DataCoSupplyChainDataset.csv
+
+# Python/Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Excel/Local Temp files
+~$*.xlsx
+
+#personal files
+notes.md
+explanantion.md
